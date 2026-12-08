@@ -62,7 +62,7 @@
       "featured": 9,
       "art": "loop",
       "code": "CS 146S",
-      "lastCheckedAt": "2026-12-07T01:15:21.018Z",
+      "lastCheckedAt": "2026-12-08T06:27:46.365Z",
       "contentChangedAt": "2026-10-26T23:09:52.009Z"
     },
     {
@@ -94,7 +94,7 @@
       "featured": 8,
       "art": "model",
       "code": "CS 336",
-      "lastCheckedAt": "2026-12-07T01:15:21.018Z"
+      "lastCheckedAt": "2026-12-08T06:27:46.365Z"
     },
     {
       "id": "sjtu-intro",
@@ -125,8 +125,8 @@
       "featured": 7,
       "art": "wave",
       "code": "学森挑战计划",
-      "lastCheckedAt": "2026-12-07T01:15:21.018Z",
-      "contentChangedAt": "2026-12-07T01:15:21.018Z"
+      "lastCheckedAt": "2026-12-08T06:27:46.365Z",
+      "contentChangedAt": "2026-12-08T06:27:46.365Z"
     },
     {
       "id": "hello-agents",
@@ -159,9 +159,9 @@
       "featured": 6,
       "art": "agent",
       "code": "开源实践",
-      "lastCheckedAt": "2026-12-07T01:15:21.018Z",
-      "upstreamUpdatedAt": "2026-12-06T10:38:56Z",
-      "contentChangedAt": "2026-12-07T01:15:21.018Z"
+      "lastCheckedAt": "2026-12-08T06:27:46.365Z",
+      "upstreamUpdatedAt": "2026-12-07T04:14:06Z",
+      "contentChangedAt": "2026-12-08T06:27:46.365Z"
     },
     {
       "id": "autogeo",
@@ -194,7 +194,7 @@
       "featured": 5,
       "art": "search",
       "code": "搜索优化",
-      "lastCheckedAt": "2026-12-07T01:15:21.018Z",
+      "lastCheckedAt": "2026-12-08T06:27:46.365Z",
       "upstreamUpdatedAt": "2026-06-14T02:17:31Z"
     },
     {
@@ -227,9 +227,9 @@
       "featured": 4,
       "art": "nodes",
       "code": "智能体入门",
-      "lastCheckedAt": "2026-12-07T01:15:21.018Z",
-      "upstreamUpdatedAt": "2026-12-04T20:14:06Z",
-      "contentChangedAt": "2026-12-05T01:52:27.795Z"
+      "lastCheckedAt": "2026-12-08T06:27:46.365Z",
+      "upstreamUpdatedAt": "2026-12-07T17:33:28Z",
+      "contentChangedAt": "2026-12-08T06:27:46.365Z"
     },
     {
       "id": "smol-course",
@@ -261,7 +261,7 @@
       "featured": 3,
       "art": "model",
       "code": "模型对齐",
-      "lastCheckedAt": "2026-12-07T01:15:21.018Z",
+      "lastCheckedAt": "2026-12-08T06:27:46.365Z",
       "upstreamUpdatedAt": "2026-10-06T09:38:49Z",
       "contentChangedAt": "2026-10-06T23:05:40.249Z"
     },
@@ -295,7 +295,7 @@
       "featured": 2,
       "art": "search",
       "code": "原始研究",
-      "lastCheckedAt": "2026-12-07T01:15:21.018Z",
+      "lastCheckedAt": "2026-12-08T06:27:46.365Z",
       "upstreamUpdatedAt": "2025-10-30T02:55:23Z"
     }
   ],
@@ -304,14 +304,14 @@
       "id": "penn",
       "name": "宾夕法尼亚大学课程目录",
       "ok": false,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "message": "fetch failed"
     },
     {
       "id": "stanford",
       "name": "斯坦福大学计算机课程",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "hash": "79facd4d897eb421752a1268be2a2e45e6416bf164c6115a4826a7b8b846d392",
       "changed": false,
       "lastChangedAt": "2026-09-16T22:13:12.687Z"
@@ -320,28 +320,28 @@
       "id": "sjtu",
       "name": "上海交通大学人工智能学习中心",
       "ok": false,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "message": "fetch failed"
     },
     {
       "id": "tsinghua",
       "name": "清华大学大模型工程师学习班",
       "ok": false,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "message": "fetch failed"
     },
     {
       "id": "penn-world-models",
       "name": "宾夕法尼亚大学 · 世界模型：让人工智能理解物理世界",
       "ok": false,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "message": "fetch failed"
     },
     {
       "id": "stanford-modern-dev",
       "name": "斯坦福大学 · 现代软件开发者：从智能编程到循环工程",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "hash": "620ebea2b5d5ebf01b79971fb1c0e28b6f57720f94aebf17b5734e7b037b09fa",
       "changed": false,
       "lastChangedAt": "2026-10-26T23:09:52.009Z"
@@ -350,7 +350,7 @@
       "id": "stanford-cs336",
       "name": "斯坦福大学 · 从零构建大语言模型",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "hash": "0acf08b881f3d21e8e6d1e68151f1747c894eb6ea6600873a1fbe9cd091b9f65",
       "changed": false,
       "lastChangedAt": null
@@ -359,25 +359,25 @@
       "id": "sjtu-intro",
       "name": "上海交通大学 · 走近大模型：从原理到应用",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
-      "hash": "a81acea6169c75b6b2183fb19bbf0f8098137e4347bba35af4891e38cad99e71",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
+      "hash": "b8ae42eb3f8bbe6c16a42d2047abfb5157f5a35e951648fe5d0d6e40adb17fc9",
       "changed": true,
-      "lastChangedAt": "2026-12-07T01:15:21.018Z"
+      "lastChangedAt": "2026-12-08T06:27:46.365Z"
     },
     {
       "id": "hello-agents",
       "name": "Datawhale 开源社区 · 从零开始构建智能体",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
-      "hash": "30d88175ae6ea8c985d7b902c1868c5c6962db8a",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
+      "hash": "c52b39dc875ca67b973dfbb3ffa8b9b675654e77",
       "changed": true,
-      "lastChangedAt": "2026-12-07T01:15:21.018Z"
+      "lastChangedAt": "2026-12-08T06:27:46.365Z"
     },
     {
       "id": "autogeo",
       "name": "AutoGEO 研究团队 · 自动优化生成式搜索中的内容可见性",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "hash": "49456df236774ea24087c44f45e9e52005b8e6a4",
       "changed": false,
       "lastChangedAt": null
@@ -386,16 +386,16 @@
       "id": "ms-agents",
       "name": "微软 · 智能体开发入门：从工具到协作",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
-      "hash": "aab2f40139c776699a2f46961ac99c8438c3c184",
-      "changed": false,
-      "lastChangedAt": "2026-12-05T01:52:27.795Z"
+      "checkedAt": "2026-12-08T06:27:46.365Z",
+      "hash": "ee20681bf677292124454a047e8c1908305fced3",
+      "changed": true,
+      "lastChangedAt": "2026-12-08T06:27:46.365Z"
     },
     {
       "id": "smol-course",
       "name": "Hugging Face · 小模型对齐与微调实践",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "hash": "b712705327d1204353a1209e991334d441b4de7e",
       "changed": false,
       "lastChangedAt": "2026-10-06T23:05:40.249Z"
@@ -404,7 +404,7 @@
       "id": "geo-research",
       "name": "GEO 研究团队 · 生成式搜索优化：论文与实验代码",
       "ok": true,
-      "checkedAt": "2026-12-07T01:15:21.018Z",
+      "checkedAt": "2026-12-08T06:27:46.365Z",
       "hash": "c9e985f2bc4b539a01e8e9d226ff2a3d8d29a888",
       "changed": false,
       "lastChangedAt": null
@@ -421,5 +421,5 @@
       "discoveredAt": "2026-09-13T11:52:36.180Z"
     }
   ],
-  "collectedAt": "2026-12-07T01:15:21.018Z"
+  "collectedAt": "2026-12-08T06:27:46.365Z"
 }
